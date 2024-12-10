@@ -1,1 +1,2 @@
 Welcome to the RawEngine wiki!
+![](https://steamuserimages-a.akamaihd.net/ugc/2061004698095406490/5A476848EC4182D98FA9820990BF43FA7E75472D/?imw=128&imh=128&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
